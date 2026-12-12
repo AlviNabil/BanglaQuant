@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pt
+*.gguf
+models/
+logs/
+queries_ignored.md
