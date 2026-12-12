@@ -5,3 +5,6 @@ __pycache__/
 models/
 logs/
 queries_ignored.md
+visualizers/
+
+.vscode/
