@@ -16,7 +16,7 @@ Apple M1 laptop, 16 GB):
 smaller and holds two thirds less memory. It costs 0.9 points of accuracy. On
 the M1 CPU it runs 1.5× slower, not faster.
 
-![Size, memory, time per post and accuracy for FP32, INT8 and INT8 + embeddings](R1/results/figures/r1_tradeoff.png)
+![Size, memory, time per post and accuracy for FP32, INT8 and INT8 + embeddings](R1/figures/r1_tradeoff.png)
 
 ### Setup
 
