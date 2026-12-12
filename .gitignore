@@ -6,5 +6,6 @@ models/
 logs/
 queries_ignored.md
 visualizers/
+results/
 
 .vscode/
